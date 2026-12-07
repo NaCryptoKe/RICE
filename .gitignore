@@ -1,0 +1,91 @@
+# Android / Android Studio
+.gradle/
+local.properties
+**/build/
+**/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+# Keep shared Android Studio project settings; ignore personal workspace state.
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries/
+.idea/**/shelf/
+.idea/**/caches/
+*.iml
+# Google services configuration may contain project identifiers and credentials.
+google-services.json
+
+# Kotlin / Java
+*.class
+*.jar.tmp
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# Windows / Visual Studio
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.pdb
+*.ilk
+*.pch
+*.obj
+*.lib
+*.exp
+
+# Linux / native build outputs
+*.o
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+compile_commands.json
+
+# Generated and packaged artifacts
+*.generated.*
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# Secrets, local configuration, credentials, and private keys
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.asc
+*.gpg
+secrets.*
+credentials.*
+
+# General OS/editor/log files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+*.log
