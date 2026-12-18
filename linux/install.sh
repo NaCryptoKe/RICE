@@ -7,6 +7,7 @@ set -euo pipefail
 # -o pipefail makes a pipeline fail if any part of it fails
 
 REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
+export REPO_DIR
 
 for step in "$REPO_DIR"/install/*.sh; do
     echo ">>> Running $(basename "$step")"
