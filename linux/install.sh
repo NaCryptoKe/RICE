@@ -7,6 +7,12 @@ set -euo pipefail
 # -o pipefail makes a pipeline fail if any part of it fails
 
 REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
+# $0 invokes the current script name or path
+# dirname extracts the directory portion of the path
+
+# printf 'REPO_DIR: %s\n'  "$REPO_DIR"
+
+# makes REPO_DIR available for child processes
 export REPO_DIR
 
 for step in "$REPO_DIR"/install/*.sh; do
