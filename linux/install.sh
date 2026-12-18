@@ -8,9 +8,9 @@ set -euo pipefail
 
 REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
 
-for step in "$REPO_DIR"/install*.sh; do
+for step in "$REPO_DIR"/install/*.sh; do
     echo ">>> Running $(basename "$step")"
-    source "$step"
+    bash "$step"
 done
 
 echo "Done. Log in on a TTY and run: Hyprland"
