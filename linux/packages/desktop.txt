@@ -1,0 +1,7 @@
+hyprland
+mesa
+waybar
+kitty
+fuzzel
+xdg-desktop-portal-hyprland
+ttf-jetbrains-mono-nerd

@@ -1,0 +1,5 @@
+base-devel
+networkmanager
+pipewire
+pipewire-pulse
+wireplumber
