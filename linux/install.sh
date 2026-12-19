@@ -20,4 +20,5 @@ for step in "$REPO_DIR"/install/*.sh; do
     bash "$step"
 done
 
-echo "Done. Log in on a TTY and run: Hyprland"
+echo "Done. Running Hyprland"
+Hyprland
