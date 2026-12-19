@@ -1,0 +1,154 @@
+/* ── Variables ────────────────────────────────────────────────────── */
+@define-color bg          #0A0A0A;
+@define-color bg1         #111111;
+@define-color bg2         #1C1C1C;
+@define-color border      #2A2A2A;
+@define-color fg          #E8E8E2;
+@define-color fg-dim      #555555;
+@define-color gold        #E8C84C;
+@define-color red         #C0392B;
+@define-color blue        #2E86DE;
+@define-color cyan        #1ABC9C;
+
+* {
+  font-family: "Excalifont", "JetBrainsMono Nerd Font", monospace;
+  font-size: 13px;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+}
+
+window#waybar {
+  background-color: transparent;
+  color: @fg;
+}
+
+/* ── Workspaces ────────────────────────────────────────────────────── */
+#workspaces {
+  margin: 0 8px;
+}
+
+#workspaces button {
+  color: @fg-dim;
+  background: transparent;
+  padding: 0 10px;
+  margin: 6px 2px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  min-width: 28px;
+  min-height: 24px;
+}
+
+#workspaces button.empty {
+  color: @gold;
+}
+
+#workspaces button:hover {
+  color: @fg;
+  background: @bg2;
+}
+
+#workspaces button.active {
+  color: @bg;
+  background: @gold;
+  font-weight: bold;
+}
+
+#workspaces button.urgent {
+  color: @bg;
+  background: @red;
+}
+
+/* ── Window title ──────────────────────────────────────────────────── */
+#window {
+  color: @fg-dim;
+  font-size: 12px;
+  padding: 0 12px;
+}
+
+/* ── Right modules shared ──────────────────────────────────────────── */
+#network,
+#battery,
+#clock {
+  color: @fg;
+  background: @bg1;
+  padding: 0 14px;
+  margin: 5px 0;
+  border-left: 1px solid @border;
+}
+
+#network { border-left: none; border-radius: 6px 0 0 6px; margin-left: 8px; }
+#clock   { border-radius: 0; }
+
+/* ── Network ───────────────────────────────────────────────────────── */
+#network {
+  color: @cyan;
+}
+
+#network.disconnected {
+  color: @fg-dim;
+}
+
+/* ── Battery ───────────────────────────────────────────────────────── */
+#battery {
+  color: @fg;
+}
+
+#battery.good {
+  color: @cyan;
+}
+
+#battery.warning {
+  color: @gold;
+}
+
+#battery.critical {
+  color: @red;
+  animation: blink 1s linear infinite;
+}
+
+#battery.charging,
+#battery.plugged {
+  color: @cyan;
+}
+
+@keyframes blink {
+  to { opacity: 0.4; }
+}
+
+/* ── Clock ─────────────────────────────────────────────────────────── */
+#clock {
+  color: @gold;
+  font-weight: bold;
+}
+
+/* ── Power button ──────────────────────────────────────────────────── */
+#custom-power {
+  color: @bg;
+  background: @red;
+  padding: 0 16px;
+  margin: 5px 8px 5px 0;
+  border-radius: 0 6px 6px 0;
+  font-size: 15px;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+#custom-power:hover {
+  background: #E74C3C;
+}
+
+/* ── Tooltip ───────────────────────────────────────────────────────── */
+tooltip {
+  background: @bg1;
+  border: 1px solid @border;
+  border-radius: 6px;
+  color: @fg;
+  font-size: 12px;
+}
+
+tooltip label {
+  color: @fg;
+}
