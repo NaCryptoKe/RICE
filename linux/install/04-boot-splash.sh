@@ -10,7 +10,7 @@ if [[ -z "${REPO_DIR:-}" ]]; then
     exit 1
 fi
 
-SPLASH_SOURCE="$REPO_DIR/linux/assets/jinx-splash.bmp"
+SPLASH_SOURCE="$REPO_DIR/linux/assets/boot-splash/jinx-splash.bmp"
 SPLASH_DEST="/etc/boot-splash/jinx-splash.bmp"
 PRESET="/etc/mkinitcpio.d/linux.preset"
 PRESET_BACKUP="/etc/mkinitcpio.d/linux.preset.rice-backup"
