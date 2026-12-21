@@ -3,3 +3,4 @@ networkmanager
 pipewire
 pipewire-pulse
 wireplumber
+ssh
