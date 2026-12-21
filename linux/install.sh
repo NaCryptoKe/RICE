@@ -21,4 +21,4 @@ for step in "$REPO_DIR"/install/*.sh; do
 done
 
 echo "Done. Running Hyprland"
-Hyprland
+#Hyprland
